@@ -1,0 +1,1 @@
+Whenever I get the chance, I enjoy taking photos of the planets with my telescopes and planetary cameras. The planets are such a fascinating element of the night sky, 
