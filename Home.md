@@ -13,7 +13,8 @@ ZWO ASI120MC-S without and with a 2x Barlow
 
 ZWO ASI662MC without and with a 2x Barlow
 
-<img width="50%" height="50%" alt="1_Celestron_NexStar8se_asi662MC_2x_Barlow" src="https://github.com/user-attachments/assets/af801d90-1128-4be4-95c9-aff32d6481a6" />
 <img width="50%" height="50%" alt="1_Celestron_NexStar8se_asi662MC_no_Barlow" src="https://github.com/user-attachments/assets/6bf958a3-196d-4f17-89b7-4999899d84e6" />
+<img width="50%" height="50%" alt="1_Celestron_NexStar8se_asi662MC_2x_Barlow" src="https://github.com/user-attachments/assets/af801d90-1128-4be4-95c9-aff32d6481a6" />
+
 
 
