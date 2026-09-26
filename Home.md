@@ -16,5 +16,9 @@ ZWO ASI662MC without and with a 2x Barlow
 <img width="50%" height="50%" alt="1_Celestron_NexStar8se_asi662MC_no_Barlow" src="https://github.com/user-attachments/assets/6bf958a3-196d-4f17-89b7-4999899d84e6" />
 <img width="50%" height="50%" alt="1_Celestron_NexStar8se_asi662MC_2x_Barlow" src="https://github.com/user-attachments/assets/af801d90-1128-4be4-95c9-aff32d6481a6" />
 
+<img src="https://github.com/lexiskernel/planetary_photography/blob/main/1_Saturn_NexStar8se_asi120mc-s_no_Barlow.png" alt="Alt Text" width="30%" height="30%"> <img src="https://github.com/lexiskernel/planetary_photography/blob/main/1_Saturn_NexStar8se_asi120mc-s_2x_Barlow.png" alt="Alt Text" width="30%" height="30%">
 
+<img src="https://github.com/lexiskernel/planetary_photography/blob/main/1_Saturn_NexStar8se_asi662MC_no_Barlow.jpg" alt="Alt Text" width="30%" height="30%"> <img src="https://github.com/lexiskernel/planetary_photography/blob/main/1_Saturn_NexStar8se_asi662MC_2x_Barlow.png" alt="Alt Text" width="30%" height="30%">
+
+<img src="https://github.com/lexiskernel/planetary_photography/blob/main/test.png" alt="Alt Text" width="40%" height="40%">  <img src="https://github.com/lexiskernel/planetary_photography/blob/main/test.jpg" alt="Alt Text" width="40%" height="40%">
 
